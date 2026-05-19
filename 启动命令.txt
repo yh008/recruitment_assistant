@@ -1,0 +1,1 @@
+docker build -t recruitment-assistant . && docker rm -f recruitment-assistant && docker run -d --name recruitment-assistant --network milvus -p 8001:8000 -p 7861:7860 --env-file .env recruitment-assistant
